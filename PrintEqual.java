@@ -6,7 +6,9 @@ public class PrintEqual {
             System.out.print("All numbers are equal");
         } else if (first != second && second != third && first!=third) {
             System.out.print("All numbers are different");
-        } else {
+        } else if(first < 0 || second < 0 || third < 0 ){
+        System.out.print("invalid input");  
+        }else{
             System.out.print("Neither all are equal or different");
         }
     }
