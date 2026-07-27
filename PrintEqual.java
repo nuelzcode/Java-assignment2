@@ -2,11 +2,11 @@ import java.util.Scanner;
 
 public class PrintEqual {
     public static void printEqual(int first, int second , int third){
-        if(first == second && second == third){
+        if(first < 0 || second < 0 || third < 0 ){
             System.out.print("All numbers are equal");
         } else if (first != second && second != third && first!=third) {
             System.out.print("All numbers are different");
-        } else if(first < 0 || second < 0 || third < 0 ){
+        } else if(first == second && second == third){
         System.out.print("invalid input");  
         }else{
             System.out.print("Neither all are equal or different");
